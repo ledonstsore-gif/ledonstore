@@ -1,0 +1,58 @@
+# Ledon Store
+
+> Online store for problem-solving household and pet products, shipping across the United States. Flat $5.99 shipping, free on orders over $50. Checkout with PayPal or card.
+
+## Pages
+
+- [Ledon Store](https://ledonstores.com/): Shop 38 problem-solving household and pet products at Ledon Store. Free US shipping on orders over $50. Easy online order tracking.
+- [Shop All Products](https://ledonstores.com/shop): Browse 38 products across 2 categories: household products and pet products. Free US shipping on orders over $50.
+- [Popular Products](https://ledonstores.com/best-seller): See the most popular products at Ledon Store, from household problem-solvers to pet travel and care essentials. Free US shipping on orders over $50.
+- [About Us](https://ledonstores.com/about-us): Ledon Store is an online shop based in Deerfield Beach, Florida, offering household and pet products across the US.
+- [Contact Us](https://ledonstores.com/contact-us): Questions about an order or a product? Contact Ledon Store by email at victor.ledon@outlook.com or call 954-496-4175.
+- [Track Your Order](https://ledonstores.com/track-orders): Track your Ledon Store order with your order number and email address. See its status and tracking details.
+- [Frequently Asked Questions](https://ledonstores.com/faq): Answers about ordering, payment, shipping, returns and your account at Ledon Store.
+- [Shipping Information](https://ledonstores.com/shipping-information): Shipping costs, delivery times and order processing at Ledon Store. Free US shipping on orders over $50.
+- [Returns & Refunds](https://ledonstores.com/returns-and-refunds): How to return an item to Ledon Store, which items can be returned, and when you'll get your refund.
+- [Privacy Policy](https://ledonstores.com/privacy-policy): How Ledon Store collects, uses and protects your personal information.
+- [Terms & Conditions](https://ledonstores.com/terms-and-conditions): The terms that apply when you use the Ledon Store website and place an order.
+
+## Products
+
+- [Handheld Garment Steamer with Lint Remover](https://ledonstores.com/product/1744230344494157824): Household Products, from $25.99
+- [Heated Electric Lunch Box for Car & Home](https://ledonstores.com/product/1689916905794052096): Household Products, from $33.99
+- [Diaper Bag Backpack with Insulated Bottle Pockets](https://ledonstores.com/product/1636285455035543552): Household Products, from $44.99
+- [Small Dog Car Safety Seat](https://ledonstores.com/product/2411100938381619100): Pet Products, from $31.99
+- [Senior Dog Rear Lift Harness](https://ledonstores.com/product/1402503560972865536): Pet Products, from $14.99
+- [Back-Seat Dog Hammock Car Seat Cover](https://ledonstores.com/product/1390562609694117888): Pet Products, from $32.99
+- [Reusable Pet Hair Remover Roller](https://ledonstores.com/product/1820830464652234752): Pet Products, from $25.99
+- [No-Spill Travel Water Bowl](https://ledonstores.com/product/1366573785234411520): Pet Products, from $22.99
+- [Self-Squeeze Mini Mop](https://ledonstores.com/product/1650408451954593792): Household Products, from $15.99
+- [2-in-1 Oil Sprayer Bottle](https://ledonstores.com/product/1715574082122551296): Household Products, from $20.99
+- [Wooden Mushroom LED Night Light](https://ledonstores.com/product/1605139484134354944): Household Products, from $26.99
+- [Automatic Water Bottle Dispenser Pump](https://ledonstores.com/product/1698623521439617024): Household Products, from $26.99
+- [LED Copper Wire Fairy Lights](https://ledonstores.com/product/E8655380-135D-4363-BD9D-CBB8B794D095): Household Products, from $18.99
+- [32 oz Fruit Infuser Water Bottle](https://ledonstores.com/product/1411947353937678336): Household Products, from $19.99
+- [Rose Flower Tree Fairy Lamp](https://ledonstores.com/product/1727138943994441728): Household Products, from $19.99
+- [Garlic Crusher & Vegetable Chopper](https://ledonstores.com/product/1633393678565781504): Household Products, from $16.99
+- [High-Pressure Garden Hose Nozzle](https://ledonstores.com/product/D2F07B87-18E8-422F-A5E2-7B118B50614B): Household Products, from $19.99
+- [Self-Stirring Electric Mixing Cup](https://ledonstores.com/product/1645250645890437120): Household Products, from $20.99
+- [3D Crystal Ball Night Light](https://ledonstores.com/product/1737406434993778688): Household Products, from $25.99
+- [Double-Sided Defrosting Cutting Board](https://ledonstores.com/product/1576859497212162048): Household Products, from $25.99
+- [Onion Holder Slicer](https://ledonstores.com/product/F16CEA79-E28B-4F3C-9749-C331D89845D7): Household Products, from $17.99
+- [Thick Fleece Duvet Cover](https://ledonstores.com/product/1355AFF2-4533-4772-A5AC-0F0D74F00E26): Household Products, from $59.99
+- [Coffee Mug Warmer](https://ledonstores.com/product/882BFFFA-F650-4B1A-B793-AAA9C0BBDBB0): Household Products, from $19.99
+- [Large Kitchen Utensil Holder](https://ledonstores.com/product/D272F877-2B5A-48E3-A012-C6D77CBE6A55): Household Products, from $20.99
+- [Rechargeable Electric Citrus Juicer](https://ledonstores.com/product/1738468600836526080): Household Products, from $31.99
+- [Nordic Decorative Throw Pillow](https://ledonstores.com/product/1393165311670358016): Household Products, from $26.99
+- [Kitchen Knife Set](https://ledonstores.com/product/8192A75B-A147-48B3-BB0D-F05D6A4FAA54): Household Products, from $27.99
+- [UV Toothbrush Holder & Toothpaste Dispenser](https://ledonstores.com/product/1757654250022244352): Household Products, from $28.99
+- [Ultra-Thin Robot Vacuum Cleaner](https://ledonstores.com/product/1592703208689389568): Household Products, from $143.99
+- [Collapsible Silicone Water Bottle](https://ledonstores.com/product/5E42E763-EBF4-4BFE-BD90-03E7FBDFBE37): Household Products, from $16.99
+- [Printed Blackout Bedroom Curtains](https://ledonstores.com/product/1450275773595389952): Household Products, from $23.99
+- [Matte Ceramic Dinner Plate](https://ledonstores.com/product/E3DA5D9B-D68B-4C63-86B6-BE79A7A3C6FF): Household Products, from $25.99
+- [Cordless Electric Air Duster](https://ledonstores.com/product/1392376567887433728): Household Products, from $50.99
+- [Solid Wood Parquet Cutting Board](https://ledonstores.com/product/FB3F3312-20B6-4BFB-BBDF-09D78243FEEA): Household Products, from $33.99
+- [Black Walnut Cutting Board Tray](https://ledonstores.com/product/FF355ADD-E4FC-4A4E-9E35-073FD124D3CF): Household Products, from $40.99
+- [Portable Rechargeable Juice Blender](https://ledonstores.com/product/2603100340021608800): Household Products, from $27.99
+- [Wall-Mounted Soap Grater Dispenser](https://ledonstores.com/product/2409141008341619300): Household Products, from $24.99
+- [Heat-Resistant Oven Gloves](https://ledonstores.com/product/1654681047189573632): Household Products, from $16.99

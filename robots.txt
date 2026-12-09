@@ -1,6 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /cart
+Disallow: /checkout
+Disallow: /checkout/payment
+Disallow: /checkout/complete
 Disallow: /login
 Disallow: /register
 Disallow: /forgot-password
